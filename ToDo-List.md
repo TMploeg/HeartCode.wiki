@@ -6,3 +6,4 @@
 - define code standards
 - decide frontend frameworks
 - define styling rules
+- configure repository
