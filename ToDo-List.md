@@ -1,6 +1,6 @@
 # TODO LIST
 
-- decide frontend frameworks
+- decide frontend frameworks (Else)
 - define styling rules
 - configure repository
 - define code standards
