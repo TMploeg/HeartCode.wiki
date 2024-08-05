@@ -13,6 +13,7 @@ users primarily (exclusively?) use the app via mobile
 
 - user can register an account and login
 - user has a username
+- user has a password
 - login is required for entering the app
 - user can login with username without password
 - critical/sensitive data should remain private
@@ -35,11 +36,6 @@ enable communication between users via text
 ## <span style="color: #006aff">Update user info</span>
 
 users can update their user data in their account page
-
-## <span style="color: #006aff">Authentication</span>
-
-accounts are secured through passwords
-users need to register/login with password
 
 ## <span style="color: #006aff">"People who liked you" browse page</span> <span style="color: #aaad13">(PREMIUM)</span>
 
