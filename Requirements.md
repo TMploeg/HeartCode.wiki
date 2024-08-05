@@ -84,11 +84,11 @@ general information about the user
 - message replies (send message with link/reference to previous message)
 - message reactions (add emoji to a message send by conversation partner)
 
+## OPTIONAL
+
 ### Custom like/dislike method
 
 on the browse screen, the user can perform a specific action (not yet specified) to like or dislike the profile
-
-## OPTIONAL
 
 ### Random chatroom
 
