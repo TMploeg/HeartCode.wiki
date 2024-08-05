@@ -4,6 +4,7 @@
 - <span style="color: #006aff">blue: desirable</span>
 - <span style="color: gray">gray: optional</span>
 
+# REQUIRED
 ## <span style="color: green">Mobile first</span>
 
 users primarily (exclusively?) use the app via mobile
@@ -28,6 +29,8 @@ display a profile on the screen (one at a time), user can like or dislike the pr
 ## <span style="color: green">Chat</span>
 
 enable communication between users via text
+
+# DESIRABLE
 
 ## <span style="color: #006aff">Update user info</span>
 
@@ -92,6 +95,8 @@ general information about the user
 ## <span style="color: #006aff">Custom like/dislike method</span>
 
 on the browse screen, the user can perform a specific action (not yet specified) to like or dislike the profile
+
+# OPTIONAL
 
 ## <span style="color: gray">Random chatroom</span>
 
