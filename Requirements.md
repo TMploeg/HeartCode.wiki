@@ -1,15 +1,11 @@
 # REQUIREMENTS
 
-- <span style="color: green;">green: required</span>
-- <span style="color: #006aff">blue: desirable</span>
-- <span style="color: gray">gray: optional</span>
-
-# REQUIRED
-## <span style="color: green">Mobile first</span>
+## REQUIRED
+### Mobile first
 
 users primarily (exclusively?) use the app via mobile
 
-## <span style="color: green">Accounts</span>
+### Accounts
 
 - user can register an account and login
 - user has a username
@@ -18,39 +14,39 @@ users primarily (exclusively?) use the app via mobile
 - user can login with username without password
 - critical/sensitive data should remain private
 
-## <span style="color: green">Browse profiles</span>
+### Browse profiles
 
 display a profile on the screen (one at a time), user can like or dislike the profile (via buttons)
 
-## <span style="color: green">Profile matching</span>
+### Profile matching
 
 - if two users liked each other they are a match
 - when a user is matched they will be notified and they will have access to a chat with the matched user
 
-## <span style="color: green">Chat</span>
+### Chat
 
 enable communication between users via text
 
-# DESIRABLE
+## DESIRABLE
 
-## <span style="color: #006aff">Update user info</span>
+### Update user info
 
 users can update their user data in their account page
 
-## <span style="color: #006aff">"People who liked you" browse page</span> <span style="color: #aaad13">(PREMIUM)</span>
+### "People who liked you" browse page (**PREMIUM**)
 
 view people who liked your profile to more easily find matches
 
-## <span style="color: #006aff">Preference matching</span>
+### Preference matching
 
 includes matching algorithm to find users that match your preferences when browsing
 
 - gender: select prefered gender(s) for matches
 - location: if no matches in area, matches from elsewhere are acceptable if the user has agreed to long distance
 
-## <span style="color: #006aff">User info: Photo</span>
+### User info: Photo
 
-## <span style="color: #006aff">User info: Gender</span>
+### User info: Gender
 
 - male
 - female
@@ -58,47 +54,47 @@ includes matching algorithm to find users that match your preferences when brows
 - binary
 - prefer not to say
 
-## <span style="color: #006aff">User info: Location</span>
+### User info: Location
 
 users can be matched based on distance
 
 not visible to other users
 
-## <span style="color: #006aff">User info: Age</span>
+### User info: Age
 
 users can select acceptable age ranges
 
-## <span style="color: #006aff">User info: Relation types</span>
+### User info: Relation types
 
 casual, serious commitment, etc.
 
-## <span style="color: #006aff">User info: Bio</span>
+### User info: Bio
 
 general information about the user
 
-## <span style="color: #006aff">Profile review</span>
+### Profile review
 
 - if a chat has no activity for (x) amount of time, the app will ask the user for feedback: ask if they want to rate the matched user and ask rating if yes
 - badges give information about user provided by users they have interacted with (ex: user showed up for most recent date)
 - users cannot see their own badges
 
-## <span style="color: #006aff">Chat expansion</span>
+### Chat expansion
 
 - emojis
 - message replies (send message with link/reference to previous message)
 - message reactions (add emoji to a message send by conversation partner)
 
-## <span style="color: #006aff">Custom like/dislike method</span>
+### Custom like/dislike method
 
 on the browse screen, the user can perform a specific action (not yet specified) to like or dislike the profile
 
-# OPTIONAL
+## OPTIONAL
 
-## <span style="color: gray">Random chatroom</span>
+### Random chatroom
 
 place user in chatroom with random users to connect with or talk to
 
-## <span style="color: gray">User reporting</span>
+### User reporting
 
 users can be reported for various reasons
 
@@ -108,16 +104,16 @@ users can be reported for various reasons
 
 reported accounts will be checked by mod/admin, who can decide to ban/suspend the account
 
-## <span style="color: gray">Custom account page</span>
+### Custom account page
 
 allow customizing of account page to show personal data in an interesting way
 
-## <span style="color: gray">Desktop friendly</span>
+### Desktop friendly
 
 app should function and look acceptable on desktop
 
-## <span style="color: gray">User info: career</span>
+### User info: career
 
-## <span style="color: gray">User info: hobbies</span>
+### User info: hobbies
 
-## <span style="color: gray">User info: length</span>
+### User info: length
